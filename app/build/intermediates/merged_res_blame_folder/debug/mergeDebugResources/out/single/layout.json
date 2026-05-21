@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.parejas.verdadoreto.app-mergeDebugResources-30:\\layout\\activity_results.xml",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.parejas.verdadoreto.app-main-33:\\layout\\activity_results.xml"
+    },
+    {
+        "merged": "com.parejas.verdadoreto.app-mergeDebugResources-30:/layout/activity_setup.xml",
+        "source": "com.parejas.verdadoreto.app-main-33:/layout/activity_setup.xml"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.parejas.verdadoreto.app-mergeDebugResources-30:\\layout\\activity_game.xml",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.parejas.verdadoreto.app-main-33:\\layout\\activity_game.xml"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.parejas.verdadoreto.app-mergeDebugResources-30:\\layout\\activity_setup.xml",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.parejas.verdadoreto.app-main-33:\\layout\\activity_setup.xml"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.parejas.verdadoreto.app-mergeDebugResources-30:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.parejas.verdadoreto.app-main-33:\\layout\\activity_main.xml"
+    }
+]

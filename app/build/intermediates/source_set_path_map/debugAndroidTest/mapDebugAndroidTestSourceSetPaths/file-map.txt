@@ -1,0 +1,5 @@
+com.parejas.verdadoreto.test.app-core-1.6.1-0 C:\Users\USUARIO\.gradle\caches\9.0.0\transforms\83f95cd02fd5ba40b9eb3a2ddecaaf60\transformed\core-1.6.1\res
+com.parejas.verdadoreto.test.app-androidTest-1 C:\Users\USUARIO\OneDrive\Documents\Apps\Juego_Verdad_O_Reto\app\build\generated\res\resValues\androidTest\debug
+com.parejas.verdadoreto.test.app-mergeDebugAndroidTestResources-2 C:\Users\USUARIO\OneDrive\Documents\Apps\Juego_Verdad_O_Reto\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.parejas.verdadoreto.test.app-mergeDebugAndroidTestResources-3 C:\Users\USUARIO\OneDrive\Documents\Apps\Juego_Verdad_O_Reto\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.parejas.verdadoreto.test.app-debugAndroidTest-4 C:\Users\USUARIO\OneDrive\Documents\Apps\Juego_Verdad_O_Reto\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

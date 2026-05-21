@@ -1,0 +1,29 @@
+# Proyecto: Verdad o Reto (Parejas)
+
+## 1. Seguridad y Comunicación
+- Idioma: Español.
+- Regla de oro: Antes de implementar módulos complejos, usa `/grill-me` para validar reglas de negocio. No asumas funcionamientos.
+
+## 2. Arquitectura y Código (MVC)
+- Patrón Obligatorio: MVC (Modelo-Vista-Controlador) estricto con alta cohesión y bajo acoplamiento.
+  - Models: Clases puras de datos (POJOs), sin lógica de presentación.
+  - Views: Exclusivo para interfaces XML. Cero lógica de negocio. Obligatorio externalizar todos los textos en `strings.xml`, no hardcodear cadenas.
+  - Controllers: Intermediarios que manejan la lógica de turnos, gestión de estado y llamadas a la base de datos de Supabase.
+- Lenguaje: Java (Android Nativo).
+- Límite de Tamaño Estricto: NINGÚN archivo debe superar las 150 líneas de código. Si un archivo alcanza este límite, debes detenerte y refactorizar, delegando responsabilidades a clases auxiliares o submódulos.
+- Encapsulamiento: Agrupa y encajona los componentes lógicamente. Oculta la implementación interna de las clases utilizando los modificadores de acceso correctos (`private`, `protected`). Expón solo lo necesario a través de interfaces públicas.
+
+## 3. Buenas Prácticas y Patrones Adicionales
+- SOLID: Aplica rigurosamente el Principio de Responsabilidad Única (SRP). Cada clase y cada método debe tener una sola razón para cambiar.
+- Operaciones Asíncronas (I/O): Toda llamada de red a Supabase o procesamiento pesado debe ejecutarse en hilos secundarios (usando `ExecutorService` o callbacks). Está terminantemente prohibido bloquear el Hilo Principal (UI Thread).
+- Nomenclatura Estándar: Usa PascalCase para Clases, camelCase para métodos y variables, y UPPER_SNAKE_CASE para constantes. Los nombres deben ser autodescriptivos; evita variables genéricas como `data`, `x` o `temp`.
+- Clean Code (Early Return): Evita el anidamiento profundo de condicionales (el anti-patrón "Arrow Code"). Utiliza retornos anticipados para manejar casos de error al principio de los métodos.
+- Manejo de Errores: Captura excepciones específicas, no uses un bloque `catch (Exception e)` genérico a menos que sea el último recurso de la capa más alta.
+
+## 4. Niveles de Permiso
+- [Auto]: Leer archivos, aplicar linters de Java, ejecutar tests unitarios.
+- [Ask]: Modificar `build.gradle`, alterar esquema de Supabase/PostgreSQL, generar el APK final.
+- [Never]: Quemar credenciales, tokens o URLs en el código fuente (obligatorio usar `local.properties`), mezclar lógica en Views.
+
+## 5. Gestión de Agentes
+- Utiliza subagentes en paralelo siempre que sea posible (ej. un subagente crea los tests unitarios mientras otro refactoriza un controlador para no superar las 150 líneas).

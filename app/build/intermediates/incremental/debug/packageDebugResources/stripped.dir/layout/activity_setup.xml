@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/color_base_dark"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/margin_medium">
+
+        <TextView
+            android:id="@+id/tvSetupTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_medium"
+            android:text="@string/setup_title"
+            android:textColor="@color/color_text_primary"
+            android:textSize="@dimen/text_title"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilPlayerOne"
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_xlarge"
+            android:hint="@string/setup_player_one_hint"
+            app:boxStrokeColor="@color/color_primary_pink"
+            app:hintTextColor="@color/color_primary_pink"
+            app:layout_constraintTop_toBottomOf="@id/tvSetupTitle">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etPlayerOneName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textPersonName"
+                android:maxLength="20" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilPlayerTwo"
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_medium"
+            android:hint="@string/setup_player_two_hint"
+            app:boxStrokeColor="@color/color_primary_pink"
+            app:hintTextColor="@color/color_primary_pink"
+            app:layout_constraintTop_toBottomOf="@id/tilPlayerOne">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etPlayerTwoName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textPersonName"
+                android:maxLength="20" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView
+            android:id="@+id/tvSelectLevel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_xlarge"
+            android:text="@string/setup_select_level"
+            android:textColor="@color/color_text_primary"
+            android:textSize="@dimen/text_subtitle"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tilPlayerTwo" />
+
+        <GridLayout
+            android:id="@+id/gridLayoutLevels"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_medium"
+            android:columnCount="2"
+            android:rowCount="2"
+            app:layout_constraintTop_toBottomOf="@id/tvSelectLevel">
+
+            <!-- Card Inocente -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardInocente"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_rowWeight="1"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                app:cardBackgroundColor="@color/color_inocente_primary"
+                app:cardCornerRadius="16dp"
+                app:strokeColor="@android:color/transparent"
+                app:strokeWidth="2dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="24dp"
+                    android:gravity="center">
+                    <ImageView android:layout_width="72dp" android:layout_height="72dp" android:src="@drawable/ic_nivel_inocente" android:scaleType="centerCrop"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/level_inocente" android:textColor="@color/color_on_primary" android:textSize="18sp" android:textStyle="bold" android:layout_marginTop="12dp"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Card Coqueto -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardCoqueto"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_rowWeight="1"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                app:cardBackgroundColor="@color/color_coqueto_primary"
+                app:cardCornerRadius="16dp"
+                app:strokeColor="@android:color/transparent"
+                app:strokeWidth="2dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="24dp"
+                    android:gravity="center">
+                    <ImageView android:layout_width="72dp" android:layout_height="72dp" android:src="@drawable/ic_nivel_coqueto" android:scaleType="centerCrop"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/level_coqueto" android:textColor="@color/color_on_primary" android:textSize="18sp" android:textStyle="bold" android:layout_marginTop="12dp"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Card Atrevido -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardAtrevido"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_rowWeight="1"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                app:cardBackgroundColor="@color/color_atrevido_primary"
+                app:cardCornerRadius="16dp"
+                app:strokeColor="@android:color/transparent"
+                app:strokeWidth="2dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="24dp"
+                    android:gravity="center">
+                    <ImageView android:layout_width="72dp" android:layout_height="72dp" android:src="@drawable/ic_nivel_atrevido" android:scaleType="centerCrop"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/level_atrevido" android:textColor="@color/color_on_primary" android:textSize="18sp" android:textStyle="bold" android:layout_marginTop="12dp"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Card Sin Límites -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardSinLimites"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_rowWeight="1"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                app:cardBackgroundColor="@color/color_sin_limites_primary"
+                app:cardCornerRadius="16dp"
+                app:strokeColor="@android:color/transparent"
+                app:strokeWidth="2dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="24dp"
+                    android:gravity="center">
+                    <ImageView android:layout_width="72dp" android:layout_height="72dp" android:src="@drawable/ic_nivel_sin_limites" android:scaleType="centerCrop"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/level_sin_limites" android:textColor="@color/color_on_primary" android:textSize="18sp" android:textStyle="bold" android:layout_marginTop="12dp"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+        </GridLayout>
+
+        <TextView
+            android:id="@+id/tvSelectRounds"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_xlarge"
+            android:text="Cambiar nivel cada X rondas (0 = Nunca)"
+            android:textColor="@color/color_text_primary"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/gridLayoutLevels" />
+
+        <com.google.android.material.slider.Slider
+            android:id="@+id/sliderRounds"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:valueFrom="0.0"
+            android:valueTo="20.0"
+            android:stepSize="5.0"
+            android:value="5.0"
+            app:tickVisible="true"
+            app:thumbColor="@color/color_primary_pink"
+            app:trackColorActive="@color/color_primary_variant"
+            app:trackColorInactive="@color/color_surface_variant"
+            app:layout_constraintTop_toBottomOf="@id/tvSelectRounds" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnPlay"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginTop="@dimen/margin_xlarge"
+            android:text="@string/btn_play"
+            android:textSize="@dimen/text_body"
+            app:cornerRadius="@dimen/btn_corner_radius"
+            android:backgroundTint="@color/color_primary_pink"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/sliderRounds"
+            app:layout_constraintVertical_bias="1.0" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

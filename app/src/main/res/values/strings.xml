@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">Verdad o Reto</string>
+    <string name="main_title">Verdad o Reto</string>
+    <string name="main_subtitle">Para Parejas ❤️</string>
+    <string name="btn_start_game">Iniciar Partida</string>
+    
+    <string name="setup_title">Configurar Partida</string>
+    <string name="setup_player_one_hint">Nombre del Jugador 1</string>
+    <string name="setup_player_two_hint">Nombre del Jugador 2</string>
+    <string name="setup_select_level">Elige la Intensidad</string>
+    
+    <string name="level_inocente">Inocente</string>
+    <string name="level_coqueto">Coqueto</string>
+    <string name="level_atrevido">Atrevido</string>
+    <string name="level_sin_limites">Sin Límites</string>
+    
+    <string name="level_inocente_desc">Romántico y tierno</string>
+    <string name="level_coqueto_desc">Juguetón y coqueto</string>
+    <string name="level_atrevido_desc">Atrevido y provocador</string>
+    <string name="level_sin_limites_desc">Sin restricciones</string>
+    
+    <string name="btn_play">¡A Jugar!</string>
+    
+    <string name="game_round_label">Ronda %1$d</string>
+    <string name="game_turn_label">Turno de: %1$s</string>
+    <string name="round_number">Ronda %d</string>
+    
+    <string name="btn_truth">Verdad</string>
+    <string name="btn_dare">Reto</string>
+    <string name="btn_completed">✅ Completado</string>
+    <string name="btn_reject">❌ Rechazar</string>
+    <string name="btn_end_game">Terminar Partida</string>
+    
+    <string name="card_type_truth">VERDAD</string>
+    <string name="card_type_dare">RETO</string>
+    
+    <string name="rejections_label">%1$d ❌</string>
+    
+    <string name="results_title">Resultados</string>
+    <string name="results_rounds_played">Rondas jugadas: %1$d</string>
+    <string name="rounds_played">Rondas jugadas: %d</string>
+    <string name="results_rejections">Rechazos: %1$d</string>
+    <string name="results_winner_label">🏆 Menos rechazos</string>
+    
+    <string name="results_tie">¡Empate!</string>
+    <string name="result_tie">¡Empate!</string>
+    <string name="trophy_tie">🤝</string>
+    <string name="result_winner">¡%s gana!</string>
+    <string name="trophy_winner">🏆</string>
+    
+    <string name="btn_play_again">Jugar de Nuevo</string>
+    <string name="btn_back_to_menu">Volver al Inicio</string>
+    
+    <!-- Errors -->
+    <string name="error_empty_names">Ambos nombres son obligatorios</string>
+    <string name="error_name_too_short">El nombre debe tener al menos 2 caracteres</string>
+    <string name="error_name_too_long">El nombre no puede tener más de 20 caracteres</string>
+    <string name="error_no_level_selected">Selecciona un nivel de intensidad</string>
+    <string name="error_loading_cards">Error al cargar las cartas</string>
+    <string name="error_no_cards_available">No hay cartas disponibles</string>
+    
+    <string name="loading_cards">Cargando cartas...</string>
+    <string name="label_intensity_escalated">¡Intensidad aumentada a %1$s!</string>
+    <string name="intensity_escalated">¡Nivel escalado a %s!</string>
+    
+    <string name="emoji_inocente">🟢</string>
+    <string name="emoji_coqueto">🟡</string>
+    <string name="emoji_atrevido">🟠</string>
+    <string name="emoji_sin_limites">🔴</string>
+</resources>
